@@ -39,7 +39,7 @@ Logic Core: State-management algorithm that compares Entry_Data vs Exit_Data aga
 1. Clone the repository:
 
 Bash
-git clone https://github.com/yourusername/LookLock.git
+git clone https://github.com/yourusername/LookLock---CV-Textile-Security.git
 cd LookLock
 2. Install dependencies:
 
